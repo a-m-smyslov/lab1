@@ -67,3 +67,7 @@ int Fraction::getWhole() {
     return data[0];
 }
 
+void Fraction::sum(const Fraction &fraction) {
+    data[0] += fraction.data[0];
+}
+
