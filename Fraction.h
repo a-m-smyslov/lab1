@@ -31,7 +31,7 @@ public:
 
     friend ostream &operator<<(ostream &os, const Fraction &fraction);
 
-    friend istream &operator>>(istream &is, Fraction &fraction);
+    friend istream &operator>>(istream &is, const Fraction &fraction);
 
     void sum(const Fraction &fraction);
 };

@@ -30,7 +30,7 @@ ostream &operator<<(ostream &os, const Fraction &fraction) {
     return os;
 }
 
-istream &operator>>(istream &is, Fraction &fraction) {
+istream &operator>>(istream &is, const Fraction &fraction) {
     int whole = 0, numerator = 0, denominator = 1;
     char slash;
     cout << "type in format 1 2/3" << endl;
@@ -69,5 +69,6 @@ int Fraction::getWhole() {
 
 void Fraction::sum(const Fraction &fraction) {
     data[0] += fraction.data[0];
+    fraction.data[0] =333;
 }
 
